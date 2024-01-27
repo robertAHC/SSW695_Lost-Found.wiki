@@ -7,11 +7,9 @@ The roles vary for each type of product and, for small project teams, folks will
 
 - Project Lead: Robert Hernandez
 - Project Manager: Robert Hernandez
-- Development Lead: ?
 - Architect: Robert Hernandez
 - Developers: Ishan Sanjaykumar Patel, Aayushi Hemanshu Desai 
 - DevOps lead: Jashil Mehta 
-- Test Lead: ?
 - UX Designer: Team?
 - Risk Management: Team?
 - Requirements Engineer: Team?
