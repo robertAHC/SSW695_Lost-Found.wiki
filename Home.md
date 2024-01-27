@@ -1,10 +1,7 @@
 ## Project Overview
-This is where you would provide a brief description of the project, at most 2 paragraphs.  Describe what is the problem you are trying to solve and how your solution will address the problem.  Describe what success looks like for this project.
+Undoubtedly, one of the most aggravating and stressful situations that could happen to someone in a public area is to lose a valuable item such as a (passport, wallet, keys, or personal electronic device). For this reason, our team is working on a project to help the community lessen this problem. This project aims to create a simple and reliable system allowing users to locate and recover their missing items. In addition to serving as a tool for locating missing items, it will encourage others to play an essential role in helping others find their missing items by simplifying the search process. Success to us is knowing that we were able to help someone find their valuable item faster due to the use of our tool.
 
 ## Roles
-
-The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
-
 - Project Lead: Robert Hernandez
 - Project Manager: Robert Hernandez
 - Architect: Robert Hernandez
@@ -15,6 +12,9 @@ The roles vary for each type of product and, for small project teams, folks will
 - Requirements Engineer: Team?
 
 ## Communications Plan
+The team is planning to meet weekly to go over the progress of the project during/or:
+* Class time 
+* Via online services such as Zoom
 
 ## Risks
 Describe any risks that you see for this project, and how they will be track and monitored.
