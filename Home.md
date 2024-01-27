@@ -21,10 +21,6 @@ These meetings form the core of the team’s collaboration and can be used for b
 
 Whether you have your working meetings during class time or not, each team should also agree upon some recurring time(s) when to meet to work as a group in case it is needed.   State here what has been agreed upon for the working team meetings.
 
-## Timeline and Milestones
-
-Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
-
 ## Risks
 Describe any risks that you see for this project, and how they will be track and monitored.
 
