@@ -10,6 +10,8 @@ After discussing which project the team would like to work on, the project that 
 ## Week 3
 The team created the Project Kickoff document, where the team briefly shared and described what the project was going to be about to the stakeholder. In addition, the team created a brief project presentation to share with the stakeholder and the other teammates what this project would be about.
 
+* [[Project Kickoff Word Document |Assignment 1 - Team Project Description.docx]]
+
 ## Week 4
 
 ## Week 5 - Start of Sprint 1
