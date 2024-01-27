@@ -1,12 +1,14 @@
 ## Timeline and Milestones
-
-Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
+This page briefly describes what is to be expected during the current week. The team will get together and discuss how each other can participate and help move forward with the project.
 
 ## Week 1
+The team came up with potential project ideas, and each idea was discussed and presented for a vote. 
 
 ## Week 2
+After discussing which project the team would like to work on, the project that came up with the most points was the (Lost and Found) project. See (Home) for more details. Afterward, each member of the team shared the prominent roles each one would like to lead.  
 
 ## Week 3
+The team created the Project Kickoff document, where the team briefly shared and described what the project was going to be about to the stakeholder. In addition, the team created a brief project presentation to share with the stakeholder and the other teammates what this project would be about.
 
 ## Week 4
 
