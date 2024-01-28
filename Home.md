@@ -25,6 +25,6 @@ Some of the risks that we could face as a team are:
 In order to keep track of the latest updates, the team will have a weekly meeting where each member can discuss any potential issue or any potential help that each needs in order to deliver her/his deliverable on time.
 
 ## Assumptions 
-* The primary assumption for this project is that it will be used primarily as a tool that could be used on a school campus.
+* This project will be primarily used as a tool used on a school campus.
 
 
