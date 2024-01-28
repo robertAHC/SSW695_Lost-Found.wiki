@@ -17,8 +17,14 @@ The team is planning to meet weekly to go over the progress of the project durin
 * Via online services such as Zoom
 
 ## Risks
-Describe any risks that you see for this project, and how they will be track and monitored.
+Some of the risks that we could face as a team are:
+* A team member is not able to deliver her/his part on time due to personal reasons.
+* The technologies that the team is planning to use are no longer available.
+* A team member is forced to drop the class due to personal reasons.
+
+In order to keep track of the latest updates, the team will have a weekly meeting where each member can discuss any potential issue or any potential help that each needs in order to deliver her/his deliverable on time.
 
 ## Assumptions 
-State any assumptions you have about this project.
+* The primary assumption for this project is that it will be used primarily as a tool that could be used on a school campus.
+
 
