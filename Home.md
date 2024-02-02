@@ -11,6 +11,8 @@ Undoubtedly, one of the most aggravating and stressful situations that could hap
 - Risk Management: Team?
 - Requirements Engineer: Team?
 
+Meet Rajeshkumar Jain
+
 ## Communications Plan
 The team is planning to meet weekly to go over the progress of the project during/or:
 * Class time 
