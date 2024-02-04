@@ -15,8 +15,6 @@ TO DO: the high-level context diagram and container diagram that provides views 
 
 ## High-Level Context View
 
-## Sample 
-
 ## Container
 
 # Non-functional Requirements
