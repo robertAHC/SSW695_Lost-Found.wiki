@@ -7,9 +7,9 @@ Undoubtedly, one of the most aggravating and stressful situations that could hap
 - Architect: Robert Hernandez
 - Developers: Ishan Sanjaykumar Patel, Aayushi Hemanshu Desai 
 - DevOps lead: Jashil Mehta 
-- UX Designer: Team?
-- Risk Management: Team?
-- Requirements Engineer: Team?
+- UX Designer: Team
+- Risk Management: Team
+- Requirements Engineer: Team
 
 Meet Rajeshkumar Jain
 
