@@ -13,6 +13,13 @@ The team created the Project Kickoff document, where the team briefly shared and
 * [[Project Kickoff Document and Presentation|https://github.com/robertAHC/SSW695_Lost-Found/tree/Documents]]
 
 ## Week 4
+The team was able to meet, and the following tasks were done successfully
+1. Created the Sprint planning.
+* The team is able to discuss the preliminary user's stories.
+* Todo: Assign roles for each task.
+2. Defined the project architecture
+* The team developed a preliminary architecture showing both the High-level context diagram and the Container diagram.
+* [[Architecture Link| https://github.com/robertAHC/SSW695_Lost-Found/wiki/Architecture]] 
 
 ## Week 5 - Start of Sprint 1
 
