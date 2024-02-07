@@ -15,8 +15,8 @@ The team created the Project Kickoff document, where the team briefly shared and
 ## Week 4
 The team was able to meet, and the following tasks were done successfully
 1. Created the Sprint planning.
-* The team is able to discuss the preliminary user's stories.
-* Todo: Assign roles for each task.
+* The team was able to discuss/create the preliminary user's stories.
+* Todo: The goal for this week is to assign the leading role for the user stories expected to be completed on this sprint.
 2. Defined the project architecture
 * The team developed a preliminary architecture showing both the High-level context diagram and the Container diagram.
 * [[Architecture Link| https://github.com/robertAHC/SSW695_Lost-Found/wiki/Architecture]] 
