@@ -13,7 +13,7 @@ The team created the Project Kickoff document, where the team briefly shared and
 * [[Project Kickoff Document and Presentation|https://github.com/robertAHC/SSW695_Lost-Found/tree/Documents]]
 
 ## Week 4
-The team was able to meet, and the following tasks were done successfully
+The team was able to meet, and the following tasks were done successfully:
 1. Created the Sprint planning.
 * The team was able to discuss/create the preliminary user's stories.
 * Todo: The goal for this week is to assign the leading role for the user stories expected to be completed on this sprint.
