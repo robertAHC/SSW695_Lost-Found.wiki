@@ -1,5 +1,35 @@
 # Solution Overview
-TO DO: describe in writing the overall characteristics of your proposed solution.  E.g.  type of applications, how it will be hosted, types of users.
+
+* Type of application: 
+
+The team is proposing to create a web application where via this portal users can have the opportunity to report a missing or found item. 
+
+### How it will be hosted: 
+
+The team is primarily aiming to host this web application on the following platform [AWS] 
+
+AWS: https://aws.amazon.com/application-hosting/benefits/ 
+
+Due to the following reasons:
+* Easy to use 
+
+* Flexible 
+
+* Cost-effective 
+
+* Reliable 
+
+* Scalable and high-performance 
+
+* Secure 
+
+ 
+### Type of users [Any other thoughts] 
+
+* Users: The primary user of this application. The one that could primarely provide feedback on the web application and the one reporting the missing/found item. 
+
+* Admins: The one controlling the administrator part of the system for things like revoking and granting access to the system.  
+
 
 # Technology Stacks
 TO DO: which tools, languages, frameworks, infrastructure (hosting platform), etc. you expect to adopt for your solution
@@ -11,14 +41,71 @@ TO DO: which tools, languages, frameworks, infrastructure (hosting platform), et
 ## Infrastructure
 
 # Solution Design
-TO DO: the high-level context diagram and container diagram that provides views of your solution architecture  Review the materials referenced in the link provided on Canvas on use of the C4 standard for architecture models.   I would like you to follow these standards to document your project's solution architecture views.  Create these two views using your diagraming tool of choice, then capture images of your diagrams and store them into your project repository.   You can include these diagrams on your architecture page.  The diagrams should display directly on the Wiki architecture page.   Make sure to strive for clarity in these views:  there should be a key explaining all symbols.  Annotate the diagrams to remove any ambiguities.    Provide any addition verbiage on the architecture page that will help to clarify the design.
-
 ## High-Level Context View
 
 ## Container
 
 # Non-functional Requirements
-TO DO: include here details on any of the non-functional requirements that your solution should satisfy.   Consider such concerns as:  accessibility, capacity, availability, performance, privacy, quality, scalability, testability, usability, security, etc... and how your solution will address.    Note that solutions designed on free-tier cloud platforms will obviously not be able to meet many NFRs (e.g. scalability), but remember that just as we can look at requirements in terms of vision and scope, your architecture can also be looked at in terms of what it should be if the solution reached its full potential (vision), as well as what is realistic to achieve in the the short-term (scope).  
+Accessibility: 
+
+* The system shall be accessible to all its intended users. 
+
+Capacity: 
+
+* The system shall support at least 500 students at a time. 
+
+* The system can support at least 500 entries to the database at a time. 
+
+Availability:
+
+* The system shall be available to its intended users 99.98 percent of the time (during business hours). 
+
+Performance:
+
+* The system shall be able to support at least 100 simultaneous requests per minute. 
+
+* The system shall provide a response time using Chrome, edge, or Safari in 5 seconds. 
+
+* The system shall be able to complete 99% of all the requests in less than 1 minute. 
+
+Security:
+
+* The system shall use encryption algorithms to safeguard the user’s password (Hashing).  
+
+* The system could but is not limited to bcrpyt, argon2, or scrypt, AWS Pipeline.  
+
+* The system shall lock the user if more than three attempts have been made. 
+
+Quality:
+
+* The team developing the project shall review the code before deploying it. 
+
+* The team shall test the system before deploying the system. 
+
+Testability:
+
+* The system shall offer comprehensive logging and diagnostic capabilities to enable efficient debugging and testing. 
+
+Reliability:
+
+* The system must be able to perform without failure in 99 percent of use cases.  
+
+Usability:
+
+* The system shall feature an intuitive user interface that accommodates users with varying levels of technical proficiency. 
+
+Privacy:
+
+* The system shall adhere to data protection laws (such as GDPR or CCPA) to ensure user data is collected, stored, and processed securely and ethically. 
+
 
 # Assumptions
-TO DO: include any assumptions about the architecture
+* The team assumes that the following are met in order to provide a functional and reliable product. 
+
+* The data inserted by the user is accurate and reliable. 
+
+* There will be a robust security measure to ensure the data entered is safe and secure. 
+
+* The infrastructure can be scalable depending on how big and complex we want this application to be.  
+
+* Comprehensive error handling will be in order.  
