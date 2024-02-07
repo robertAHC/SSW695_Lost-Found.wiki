@@ -50,10 +50,10 @@ Infrastructure (hosting platform):
 * AWS 
 
 # Solution Design
-## High-Level Context View
+## High-Level Context View Diagram
 ![C4_Lost_Found_Project - Page 1](https://github.com/robertAHC/SSW695_Lost-Found/assets/48092903/952af62e-b72a-4a11-8ec9-92e9fc01390f)
 
-## Container
+## Container Diagram
 ![C4_Lost_Found_Project - Page 2](https://github.com/robertAHC/SSW695_Lost-Found/assets/48092903/e9044bd0-0abd-492c-b40c-deb2372cdcfc)
 
 # Non-functional Requirements
