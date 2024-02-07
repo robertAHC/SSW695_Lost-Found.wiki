@@ -31,19 +31,30 @@ Due to the following reasons:
 * Admins: The one controlling the administrator part of the system for things like revoking and granting access to the system.  
 
 
-# Technology Stacks
-TO DO: which tools, languages, frameworks, infrastructure (hosting platform), etc. you expect to adopt for your solution
+### Technology Stacks
 
-## Language
+Tools: 
 
-## Tools
+* GitHub, Visual Studio Code
 
-## Infrastructure
+Languages: 
+
+* Python, PostgreSQL, HTML, CSS 
+
+Frameworks: 
+
+* Boostrap, Django 
+
+Infrastructure (hosting platform): 
+
+* AWS 
 
 # Solution Design
 ## High-Level Context View
+![C4_Lost_Found_Project - Page 1](https://github.com/robertAHC/SSW695_Lost-Found/assets/48092903/952af62e-b72a-4a11-8ec9-92e9fc01390f)
 
 ## Container
+![C4_Lost_Found_Project - Page 2](https://github.com/robertAHC/SSW695_Lost-Found/assets/48092903/e9044bd0-0abd-492c-b40c-deb2372cdcfc)
 
 # Non-functional Requirements
 Accessibility: 
