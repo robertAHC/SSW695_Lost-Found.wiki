@@ -22,6 +22,13 @@ The team was able to meet, and the following tasks were done successfully:
 * [[Architecture Link| https://github.com/robertAHC/SSW695_Lost-Found/wiki/Architecture]] 
 
 ## Week 5 - Start of Sprint 1
+1. The team was able to accomplish the following:
+a. Set up Postgresql database with AWS
+b. Configured pgAdmind to be able to connect the database created.
+c. Created a preliminary front-end template.
+d. Designed a basic database architecture so that the team can start creating some back-end template to manipulate the data.
+
+
 
 ## Week 6 - Mid of Sprint 1
 
