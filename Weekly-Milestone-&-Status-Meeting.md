@@ -26,7 +26,7 @@ The team was able to accomplish the following:
 - Set up Postgresql database with AWS.
 - Configured pgAdmind to be able to connect the database created.
 - Created a preliminary front-end template.
-- Designed a basic database architecture so that the team can start creating some back-end template to manipulate the data.
+- Designed a basic database architecture so that the team can start creating some back-end templates to manipulate the data.
 
 
 
