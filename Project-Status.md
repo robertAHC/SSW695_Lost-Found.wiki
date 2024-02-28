@@ -10,8 +10,8 @@
 
 **Major Project Feature % completed to date**
 
-Database Created 
-Form and Landing Page 
+Database Created and 
+Form and Landing Page 100%
 
 ## Current Project Status Summary:   ✅
 
