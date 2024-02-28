@@ -59,8 +59,28 @@ Description of activities in the past week, the date, and who was involved
 * ?
 
 ## Team Project Decisions: ??
-describe any major decisions taken by the team in the past week
-N/A
+Team Meetings: The team convened multiple times during the week to discuss various ideas and updates on ongoing projects. These meetings likely served to ensure everyone was on the same page and to address any concerns or roadblocks.
+
+- Backend Template Discussions: A significant portion of the team's focus was on discussing backend templates for manipulating data and testing purposes. This indicates a focus on refining the backend infrastructure, possibly to enhance efficiency or functionality.
+
+- Work on Landing and Missing Item Pages: The team dedicated effort to work on specific pages, such as the landing page and the missing item page. This suggests attention to user experience and potentially addressing any issues or improvements needed on these pages.
+Description of activities in the past week, the date, and who was involved
+
+* Working group meeting (ALL) 02/26/2024
+* Working group meeting (ALL) 02/19/2024
+* API design and implementation (Aayushi & Robert) 02/27/2024
+* Pair programming (Ishan & Meet) 02/26/2024
+* Research (Jashil) 02/24/2024
+
+## Team Project Decisions: ??
+The team's main choice this past week was to select Amazon Web Services (AWS) as the project's cloud infrastructure supplier. The team determined which specific AWS services would best meet the needs of their project after much deliberation and study. Among these services are:
+
+- AWS RDS (Relational Database Service): The team made the decision to manage the project's database using AWS RDS. Managed database services (RDS) make administration duties like patching, backups, and provisioning easier. The team selected RDS in order to take advantage of its scalability and dependability for data management and storage related to their project.
+
+- AWS EC2 (Elastic Compute Cloud): The team decided to use AWS EC2 to host both the frontend and backend components of their application. Because EC2 offers resizable computational capacity in the cloud, the team may adjust the infrastructure's size in response to demand. The group can select the instance kinds, operating systems, and configurations for each virtual server using EC2.
+
+- AWS S3 (Simple Storage Service): The team decided to use AWS S3 to store rough data, including documents, photos, and other files. S3 provides robust and highly scalable object storage that can handle a variety of data kinds. The group can safely store and retrieve project data using S3, which offers advantages like cost-effective storage, access control, and encryption.
+
 
 ## Other Comments:
 No other comments
