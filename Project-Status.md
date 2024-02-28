@@ -42,7 +42,7 @@ describe what are the goals of the team in the upcoming week, for example:
 
 * **Ishan**: Developing front end making it more efficient. 
 
-  **Next week:** Continue Developing front end making it more efficient
+  **Next week:** Continue Developing the front end, making it more efficient
 
 * **Jashil**: Discussed AWS Service. 
 
@@ -56,8 +56,8 @@ describe what are the goals of the team in the upcoming week, for example:
 - Work on Landing and Missing Item Pages: The team dedicated effort to work on specific pages, such as the landing page and the missing item page. This suggests attention to user experience and potentially addressing any issues or improvements needed on these pages.
 Description of activities in the past week, the date, and who was involved
 
-* Working group meeting (ALL) 04/15/2022 ??
-* Pair programming & debugging (Bob & Carlos) 04/17/2022
+* Working group meeting (ALL) 
+* ?
 
 ## Team Project Decisions: ??
 describe any major decisions taken by the team in the past week
