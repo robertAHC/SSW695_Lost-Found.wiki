@@ -22,7 +22,7 @@ The team will continue to work on the needed front-end pages and work with the b
 ## Team Goals for the upcoming week: 
 describe what are the goals of the team in the upcoming week, for example:
 - Connect the front end and back end to the AWS service discussed. 
-- Finalized the user stories assigned for sprint 1.
+- Finalized the user stories assigned for Sprint 1.
 - Brainstorm/discuss the upcoming user stories for Sprint 2.
 
 ## Individual Team Member Status:
