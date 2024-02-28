@@ -18,7 +18,7 @@ Form and Landing Page 100%
 Team have successfully created the database for our project. A basic layout of the form and landing page has been created by the front end team. Team has also discussed the AWS services to be used in this project and have finalized. 
 
 ## Team Status Summary:
-Team will continue to work on front end and make connections. 
+Team will continue to work on front end and back end and make connections. 
 
 ## Team Goals for the upcoming week: 
 describe what are the goals of the team in the upcoming week, for example:
