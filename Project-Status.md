@@ -49,8 +49,11 @@ describe what are the goals of the team in the upcoming week, for example:
   **Next week:** Will connect AWS service with the backend and front team and resolve issues of connections. 
 
 ## Past week team activities: ??
-describe what the team activities were (meetings, discussions, etc)
+- Team Meetings: The team convened multiple times during the week to discuss various ideas and updates on ongoing projects. These meetings likely served to ensure everyone was on the same page and to address any concerns or roadblocks.
 
+- Backend Template Discussions: A significant portion of the team's focus was on discussing backend templates for manipulating data and testing purposes. This indicates a focus on refining the backend infrastructure, possibly to enhance efficiency or functionality.
+
+- Work on Landing and Missing Item Pages: The team dedicated effort to work on specific pages, such as the landing page and the missing item page. This suggests attention to user experience and potentially addressing any issues or improvements needed on these pages.
 Description of activities in the past week, the date, and who was involved
 
 * Working group meeting (ALL) 04/15/2022 ??
