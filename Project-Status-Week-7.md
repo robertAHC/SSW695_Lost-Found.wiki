@@ -1,5 +1,5 @@
 # Project:Lost and Found -  Status Update
-## Sprint 1
+## End of Sprint 1
 ## Date:  2024-02-28 - 2024-03-06
 ## Major Project Feature Summary:
 
@@ -30,17 +30,17 @@ The team Brainstormed/discussed the upcoming user stories for Sprint 2.
 
 * **Robert**: Reviewed the code posted by Aayushi. 
     
-  **Next week:** Planning to investigate the needed security algorithms to start brainstorming how our data can be protected and secured. In addition to assist with the upcoming user stories for Sprint 2.  
+  **Next week:** Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. In addition to assisting with the upcoming user stories for Sprint 2.  
 
 * **Aayushi**: Released the latest software update that takes care of Sprint 1. 
 
   **Next week:** Continue working on the upcoming user stories for sprint 2. 
 
-* **Meet**: Developing the front end.
+* **Meet**: Developed the front end for the missing item report. Attempting to Work on login and signup page.
 
   **Next week:**  Continue Developing the needed front-end pages needed for Sprint 2.
 
-* **Ishan**: Developing the front end.
+* **Ishan**: Developed the front end for the missing item report. Attempting to Work on login and sign-up page.
 
   **Next week:** Continue Developing the front end, making it more efficient
 
@@ -64,10 +64,12 @@ Description of activities in the past week, the date, and who was involved
 * Research on AWS services (Jashil) - 02/26/2024
 
 ## Team Project Decisions: 
-3/5/2024 - No important decision and changes to configurations/architecture was done this week.
+3/5/2024 - No important decision and/or changes to configurations/architecture was made this week.
 
 
 ## Other Comments:
+3/5/2024 - N/A
+
 The team's main choice this past week was to select Amazon Web Services (AWS) as the project's cloud infrastructure supplier. The team determined which specific AWS services would best meet the needs of their project after much deliberation and study. Among these services are:
 
 - AWS RDS (Relational Database Service): The team made the decision to manage the project's database using AWS RDS. Managed database services (RDS) make administration duties like patching, backups, and provisioning easier. The team selected RDS in order to take advantage of its scalability and dependability for data management and storage related to their project.
