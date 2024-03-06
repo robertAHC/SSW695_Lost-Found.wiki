@@ -7,9 +7,8 @@
 |:--|:--|
 | Completed | User Story #1 (Create a missing item report) ✅ |
 | Completed | User Story #2 (Add details about the missing item report) ✅ |
-| In progress | Connection between front & back end established  |
 | Completed | Preliminary database Created and landing page ✅ |
-
+| In progress | Connection between front & back end established  |
 
 
 **Major Project Feature % completed to date**
