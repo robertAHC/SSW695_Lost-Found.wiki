@@ -11,9 +11,10 @@
 
 
 **Major Project Feature % completed to date**
-
-Database Created and 
-Form and Landing Page 100%
+- Missing item report created.
+- Adding details to the missing item report has been created.
+- The connection between the front end and back end is established.
+- Database Created and landing page.
 
 ## Current Project Status Summary:   ✅
 The team has successfully completed the assigned user stories for sprint 1. These include the ability to have a basic template where the user can create a missing report and add small details about this missing item. This is a significant milestone as it proves that we can now have a working infrastructure between the front and back end and have confidence that we can communicate with the database and do basic table inserts.
