@@ -5,7 +5,9 @@
 
 | Status | Symbol | 
 |:--|:--|
-| Completed | ✅ |
+| Completed | User Story #1 (Create a missing item report) ✅ |
+| Completed | User Story #2 (Add details about the missing item report) ✅ |
+| Completed | Connection between front & back end stablished ✅ |
 
 
 **Major Project Feature % completed to date**
