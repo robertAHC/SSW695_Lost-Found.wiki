@@ -1,4 +1,4 @@
-# Project:Lost and Found -  Status Update
+# Project: Lost and Found -  Status Update
 ## End of Sprint 1
 ## Date:  2024-02-28 - 2024-03-06
 ## Major Project Feature Summary:
