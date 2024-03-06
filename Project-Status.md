@@ -8,10 +8,6 @@
 | Completed | ✅ |
 
 **Major Project Feature % completed to date**
-Missing item report created.
-- Adding details to the missing item report has been created.
-- The connection between the front end and back end is established.
-- Database Created and 
 - Form and Landing Page 100%
 
 ## Current Project Status Summary:   ✅
