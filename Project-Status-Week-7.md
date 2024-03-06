@@ -34,7 +34,7 @@ The team Brainstormed/discussed the upcoming user stories for Sprint 2.
 
 * **Robert**: Reviewed the code posted by Aayushi. 
     
-  **Next week:** Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. In addition to assisting with the upcoming user stories for Sprint 2. Potentially work on the login and signup logic.  
+  **Next week:** Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. In addition to assisting with the upcoming user stories for Sprint 2. Will potentially Work on the login and signup backend logic.  
 
 * **Aayushi**: Released the latest software update that takes care of Sprint 1. 
 
@@ -42,15 +42,15 @@ The team Brainstormed/discussed the upcoming user stories for Sprint 2.
 
 * **Meet**: Developed the front end for the missing item report. Attempting to fully Work on login and signup page.
 
-  **Next week:**  Continue Developing the needed front-end pages needed for Sprint 2.
+  **Next week:**  Continue Developing the needed front-end pages needed for Sprint 2. Will help Robert to integrate the forms (login and singup)
 
 * **Ishan**: Developed the front end for the missing item report. Attempting to fully Work on login and sign-up page.
 
-  **Next week:** Continue Developing the front end, making it more efficient
+  **Next week:** Continue Developing the front end. Will help Aayushi on report missing items and found item features.
 
 * **Jashil**: Discussed AWS Service. 
 
-  **Next week:** Will connect AWS service with the backend and front team and resolve issues of connections. 
+  **Next week:** Will help Aayushi set up S3 Bucket. 
 
 ## Past week team activities: 
 * Working group meeting (ALL) - 03/05/2024
