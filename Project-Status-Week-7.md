@@ -35,7 +35,7 @@ The team Brainstormed/discussed the upcoming user stories for Sprint 2.
 
 * **Robert**: Reviewed the code posted by Aayushi. 
     
-  **Next week:** Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. In addition to assisting with the upcoming user stories for Sprint 2.  
+  **Next week:** Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. In addition to assisting with the upcoming user stories for Sprint 2. Potentially work on the login and signup logic.  
 
 * **Aayushi**: Released the latest software update that takes care of Sprint 1. 
 
