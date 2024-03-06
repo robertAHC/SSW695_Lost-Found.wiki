@@ -40,11 +40,11 @@ The team Brainstormed/discussed the upcoming user stories for Sprint 2.
 
   **Next week:** Continue working on the upcoming user stories for sprint 2. 
 
-* **Meet**: Developed the front end for the missing item report. Attempting to Work on login and signup page.
+* **Meet**: Developed the front end for the missing item report. Attempting to fully Work on login and signup page.
 
   **Next week:**  Continue Developing the needed front-end pages needed for Sprint 2.
 
-* **Ishan**: Developed the front end for the missing item report. Attempting to Work on login and sign-up page.
+* **Ishan**: Developed the front end for the missing item report. Attempting to fully Work on login and sign-up page.
 
   **Next week:** Continue Developing the front end, making it more efficient
 
