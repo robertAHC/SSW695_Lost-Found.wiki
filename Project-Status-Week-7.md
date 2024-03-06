@@ -14,30 +14,31 @@ Database Created and
 Form and Landing Page 100%
 
 ## Current Project Status Summary:   ✅
-The team has successfully created the database for our project. The front-end team has created a basic form and landing page layout. The team has also discussed the AWS services to be used in this project and has finalized them. Additionally, every member of the backend team was able to successfully connect to the database remotely. 
+The team has successfully completed the assigned user stories for sprint 1. These include the ability to have a basic template where the user can create a missing report and add small details about this missing item. This is a significant milestone as it proves that we can now have a working infrastructure between the front and back end and have confidence that we can communicate with the database and do basic table inserts.
 
-## Team Status Summary:
-The team will continue to work on the needed front-end pages and work with the back-end team to create the needed connections/communication between the front and back. 
+## Team Status Summary: 
+Now that the team has completed the tasks assigned to Sprint, the goal is to focus on the following:
+The team Brainstormed/discussed the upcoming user stories for Sprint 2.
 
 ## Team Goals for the upcoming week: 
-describe what are the goals of the team in the upcoming week, for example:
-- Connect the front end and back end to the AWS service discussed. 
-- Finalized the user stories assigned for Sprint 1.
+- Investigate how we can host our basic application so that everyone has access to it.
+- Discuss and assign the user's stories for Sprint 2.
+- Investigate and start implementing security to encrypt users' passwords.
 - Brainstorm/discuss the upcoming user stories for Sprint 2.
 
 ## Individual Team Member Status:
 
-* **Robert**: Working on the backend and leading the team. Robert helped the team troubleshoot the issues with the database connectivity.  
+* **Robert**: Reviewed the code posted by Aayushi. 
     
-  **Next week:** Help Aayushi with the user's stories for Sprint 1.
+  **Next week:** Planning to investigate the needed security algorithms to start brainstorming how our data can be protected and secured. In addition to assist with the upcoming user stories for Sprint 2.  
 
-* **Aayushi**: Working on backend. 
+* **Aayushi**: Released the latest software update that takes care of Sprint 1. 
 
-  **Next week:** Continue working on finalizing the remainder of user stories for sprint 1. 
+  **Next week:** Continue working on the upcoming user stories for sprint 2. 
 
 * **Meet**: Developing the front end.
 
-  **Next week:**  Continue Developing the needed front-end pages needed for Sprint 1.
+  **Next week:**  Continue Developing the needed front-end pages needed for Sprint 2.
 
 * **Ishan**: Developing the front end.
 
@@ -55,6 +56,7 @@ describe what are the goals of the team in the upcoming week, for example:
 - Work on Landing and Missing Item Pages: The team dedicates effort to working on specific pages, such as the landing page and the missing item page. This suggests attention to user experience and addressing any issues or improvements needed on these pages.
 Description of activities in the past week, the date, and who was involved
 
+* Working group meeting (ALL) - 03/05/2024
 * Working group meeting (ALL) - 02/19/2024
 * Working group meeting (ALL) - 02/26/2024
 * API Design and implementation (Aayushi & Robert) - 02/27/2024
@@ -62,6 +64,10 @@ Description of activities in the past week, the date, and who was involved
 * Research on AWS services (Jashil) - 02/26/2024
 
 ## Team Project Decisions: 
+3/5/2024 - No important decision and changes to configurations/architecture was done this week.
+
+
+## Other Comments:
 The team's main choice this past week was to select Amazon Web Services (AWS) as the project's cloud infrastructure supplier. The team determined which specific AWS services would best meet the needs of their project after much deliberation and study. Among these services are:
 
 - AWS RDS (Relational Database Service): The team made the decision to manage the project's database using AWS RDS. Managed database services (RDS) make administration duties like patching, backups, and provisioning easier. The team selected RDS in order to take advantage of its scalability and dependability for data management and storage related to their project.
@@ -69,7 +75,3 @@ The team's main choice this past week was to select Amazon Web Services (AWS) as
 - AWS EC2 (Elastic Compute Cloud): The team decided to use AWS EC2 to host both the frontend and backend components of their application. Because EC2 offers resizable computational capacity in the cloud, the team may adjust the infrastructure's size in response to demand. The group can select the instance kinds, operating systems, and configurations for each virtual server using EC2.
 
 - AWS S3 (Simple Storage Service): The team decided to use AWS S3 to store rough data, including documents, photos, and other files. S3 provides robust and highly scalable object storage that can handle a variety of data kinds. The group can safely store and retrieve project data using S3, which offers advantages like cost-effective storage, access control, and encryption.
-
-
-## Other Comments:
-No other comments
