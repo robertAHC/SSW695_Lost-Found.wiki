@@ -51,6 +51,11 @@ The team Brainstormed/discussed the upcoming user stories for Sprint 2.
   **Next week:** Will connect AWS service with the backend and front team and resolve issues of connections. 
 
 ## Past week team activities: 
+* Working group meeting (ALL) - 03/05/2024
+- The team went over the latest status trough zoom and group chat.
+
+* Working group meeting (ALL) - 02/19/2024
+* Working group meeting (ALL) - 02/26/2024
 - Team Meetings: The team convened multiple times during the week to discuss various ideas and updates on ongoing projects. These meetings likely ensured everyone was on the same page and addressed any concerns or roadblocks.
 
 - Backend Template Discussions: A significant portion of the team's focus was on discussing backend templates for manipulating data and testing purposes. This indicates a focus on refining the backend infrastructure, possibly to enhance efficiency or functionality.
@@ -58,9 +63,6 @@ The team Brainstormed/discussed the upcoming user stories for Sprint 2.
 - Work on Landing and Missing Item Pages: The team dedicates effort to working on specific pages, such as the landing page and the missing item page. This suggests attention to user experience and addressing any issues or improvements needed on these pages.
 Description of activities in the past week, the date, and who was involved
 
-* Working group meeting (ALL) - 03/05/2024
-* Working group meeting (ALL) - 02/19/2024
-* Working group meeting (ALL) - 02/26/2024
 * API Design and implementation (Aayushi & Robert) - 02/27/2024
 * Pair programming (Meet & Ishan) - 02/27/2024
 * Research on AWS services (Jashil) - 02/26/2024
