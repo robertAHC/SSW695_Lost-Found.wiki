@@ -52,7 +52,7 @@ The team Brainstormed/discussed the upcoming user stories for Sprint 2.
 
 ## Past week team activities: 
 * Working group meeting (ALL) - 03/05/2024
-The team went over the latest status trough zoom and group chat.
+- The team went over the latest status trough zoom and group chat.
 
 * Working group meeting (ALL) - 02/19/2024
 * Working group meeting (ALL) - 02/26/2024
