@@ -9,7 +9,9 @@
 
 
 **Major Project Feature % completed to date**
-
+Missing item report created.
+Adding details to the missing item report has been created.
+Connection between front end and backend stablished.
 Database Created and 
 Form and Landing Page 100%
 
