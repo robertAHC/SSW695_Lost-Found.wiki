@@ -22,12 +22,12 @@ The team has successfully completed the assigned user stories for sprint 1. Thes
 
 ## Team Status Summary: 
 Now that the team has completed the tasks assigned to Sprint, the goal is to focus on the following:
-The team Brainstormed/discussed the upcoming user stories for Sprint 2.
+- The team to brainstorm/discuss the upcoming user stories for Sprint 2.
 
 ## Team Goals for the upcoming week: 
 - Investigate how we can host our basic application so that everyone has access to it.
 - Discuss and assign the user's stories for Sprint 2.
-- Investigate and start implementing security to encrypt users' passwords.
+- Investigate and start implementing some basic security rules. For instance, encrypt users' passwords.
 - Brainstorm/discuss the upcoming user stories for Sprint 2.
 
 ## Individual Team Member Status:
