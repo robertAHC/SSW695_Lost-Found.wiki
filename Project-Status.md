@@ -10,10 +10,10 @@
 
 **Major Project Feature % completed to date**
 Missing item report created.
-Adding details to the missing item report has been created.
-Connection between front end and backend stablished.
-Database Created and 
-Form and Landing Page 100%
+- Adding details to the missing item report has been created.
+- The connection between the front end and back end is established.
+- Database Created and 
+- Form and Landing Page 100%
 
 ## Current Project Status Summary:   ✅
 The team has successfully created the database for our project. The front-end team has created a basic form and landing page layout. The team has also discussed the AWS services to be used in this project and has finalized them. Additionally, every member of the backend team was able to successfully connect to the database remotely. 
