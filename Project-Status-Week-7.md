@@ -1,6 +1,6 @@
 # Project:Lost and Found -  Status Update
 ## Sprint 1
-## Date:  2024-02-21 - 2024-02-28
+## Date:  2024-02-28 - 2024-03-06
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
