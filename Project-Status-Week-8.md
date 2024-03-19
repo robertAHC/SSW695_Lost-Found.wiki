@@ -23,47 +23,44 @@
 1. User story #5 (Update item found). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
 2. User story #6 (Search for missing items). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
 3. User story #12 (Log in). This feature aims to allow the user to log into their account and use the latest feature (create missing reports, adding details to reports).
-4. User story #13 (Develop signup back end logic). The end goal is to have a fully working logic that checks for the user in the database and allows the user to log in to the application.
-5. User story $9 (Encrypt Password) - Tentative. If the team has enough time, the goal for this sprint is to add some sort of encryption algorithm to secure the password inserted on the login page.
+4. User story #13 (Develop signup back-end logic). The end goal is to have a fully working logic that checks for the user in the database and allows the user to log in to the application.
+5. User story #9 (Encrypt Password)—Tentative. If the team has enough time, the goal for this sprint is to add an encryption algorithm to secure the password inserted on the login page.
 
 ## Team Status Summary: 
-
-
-Now that the team has completed the tasks assigned to Sprint, the goal is to focus on the following:
-- The team to brainstorm/discuss the upcoming user stories for Sprint 2.
+Now that the team has discussed and agreed upon which user stories to work on for sprint 2, the team plans to continue working on those assigned tasks between this week and the next one.
 
 ## Team Goals for the upcoming week: 
-- Continue working 
-
-
-- Investigate how we can host our basic application so that everyone has access to it.
-- Discuss and assign the user's stories for Sprint 2.
-- Investigate and start implementing some basic security rules. For instance, encrypt users' passwords.
-- Brainstorm/discuss the upcoming user stories for Sprint 2.
+- Present a small demo of the current features (in progress/done) that the team was able to come up this far.
+- Continue working on the currently assigned user stories.
+- Investigate how we can host our basic application so everyone can access it.
+- Investigate and start implementing some basic security rules. For instance, how can we encrypt a user's password?
 
 ## Individual Team Member Status:
 
-* **Robert**: Reviewed the code posted by Aayushi. 
+* **Robert**: Started working on the needed code to log into the web application. The goal is to be able to communicate with the database and check for user's credentials to let them into the web application.
     
-  **Next week:** Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. In addition to assisting with the upcoming user stories for Sprint 2. Will potentially Work on the login and signup backend logic.  
+  **Next week:** Continue working on the development of the login logic. Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. 
 
-* **Aayushi**: Released the latest software update that takes care of Sprint 1. 
+* **Aayushi**: Continued working on the development of adding an image to the missing item report. 
 
-  **Next week:** Continue working on the upcoming user stories for sprint 2. 
+  **Next week:** Work on the development of the user stories that deal with updating the status of a missing item. 
 
-* **Meet**: Developed the front end for the missing item report. Attempting to fully Work on login and signup page.
+* **Meet**: Developed the login form and shared it with the team on Git Hub.
 
-  **Next week:**  Continue Developing the needed front-end pages needed for Sprint 2. Will help Robert to integrate the forms (login and singup)
+  **Next week:**  Will work with the team to create the table that displays all the missing items.
 
 * **Ishan**: Developed the front end for the missing item report. Attempting to fully Work on login and sign-up page.
 
   **Next week:** Continue Developing the front end. Will help Aayushi on report missing items and found item features.
 
-* **Jashil**: Discussed AWS Service. 
+* **Jashil**: Worked with Aayushi on the integration of S3 Bucket.
 
-  **Next week:** Will help Aayushi set up S3 Bucket. 
+  **Next week:** Continue to help Aayushi setting up and intigrating S3 Bucket. 
 
 ## Past week team activities: 
+* Working group meeting - 03/18/2024 & 3/19/2024
+- The team went over the latest status of the project. 
+
 * Working group meeting (ALL) - 03/05/2024
 - The team went over the latest status trough zoom and group chat.
 
@@ -81,8 +78,8 @@ Description of activities in the past week, the date, and who was involved
 * Research on AWS services (Jashil) - 02/26/2024
 
 ## Team Project Decisions: 
+3/19/2024 - NNTR
 3/5/2024 - No important decision and/or changes to configurations/architecture was made this week.
-
 
 ## Other Comments:
 3/5/2024 - N/A
