@@ -1,6 +1,6 @@
 # Project: Lost and Found -  Status Update
 ## End of Sprint 1
-## Date:  2024-02-28 - 2024-03-06
+## Date:  2024-03-06 - 2024-03-20
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -18,13 +18,24 @@
 - Database Created and landing page.
 
 ## Current Project Status Summary:   ✅
-The team has successfully completed the assigned user stories for sprint 1. These include the ability to have a basic template where the user can create a missing report and add small details about this missing item. This is a significant milestone as it proves that we can now have a working infrastructure between the front and back end and have confidence that we can communicate with the database and do basic table inserts.
+* Sprint Break Dates:  2024-03-11 - 2024-03-15
+* The team met and discussed the user's stories for Sprint 2. The team was able to select the user's stories for this sprint. These include working on the following features:
+1. User story #5 (Update item found). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
+2. User story #6 (Search for missing items). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
+3. User story #12 (Log in). This feature aims to allow the user to log into their account and use the latest feature (create missing reports, adding details to reports).
+4. User story #13 (Develop signup back end logic). The end goal is to have a fully working logic that checks for the user in the database and allows the user to log in to the application.
+5. User story $9 (Encrypt Password) - Tentative. If the team has enough time, the goal for this sprint is to add some sort of encryption algorithm to secure the password inserted on the login page.
 
 ## Team Status Summary: 
+
+
 Now that the team has completed the tasks assigned to Sprint, the goal is to focus on the following:
 - The team to brainstorm/discuss the upcoming user stories for Sprint 2.
 
 ## Team Goals for the upcoming week: 
+- Continue working 
+
+
 - Investigate how we can host our basic application so that everyone has access to it.
 - Discuss and assign the user's stories for Sprint 2.
 - Investigate and start implementing some basic security rules. For instance, encrypt users' passwords.
