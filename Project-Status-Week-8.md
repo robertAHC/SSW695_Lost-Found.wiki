@@ -49,13 +49,13 @@ Now that the team has discussed and agreed upon which user stories to work on fo
 
   **Next week:**  Will work with the team to create the table that displays all the missing items.
 
-* **Ishan**: Developed the front end for the missing item report. Attempting to fully Work on login and sign-up page.
+* **Ishan**: Will provide assistance developing the front-end table used to display all the missing items.
 
-  **Next week:** Continue Developing the front end. Will help Aayushi on report missing items and found item features.
+  **Next week:** Will continue to work on this task next week as well.
 
 * **Jashil**: Worked with Aayushi on the integration of S3 Bucket.
 
-  **Next week:** Continue to help Aayushi setting up and intigrating S3 Bucket. 
+  **Next week:** Continue to help Aayushi set up and integrate S3 Bucket. 
 
 ## Past week team activities: 
 * Working group meeting - 03/18/2024 & 3/19/2024
