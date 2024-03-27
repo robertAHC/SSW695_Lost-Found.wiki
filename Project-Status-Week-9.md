@@ -46,19 +46,19 @@ Now that the team has discussed and agreed upon which user stories to work on fo
 
 * **Aayushi**: Started developing the search for the missing item. Continued working on the development of adding an image to the missing item report. 
 
-  **Next week:** Develop the user stories about updating the status of a missing item/Search for missing items. 
+  **Next week:** Will collaborate with stakeholders to gather requirements and create user stories detailing the functionality needed for updating the status of a missing item and the search process for missing items.
 
 * **Meet**: Developed the login form and shared it with the team on Git Hub.
 
-  **Next week:**  Will work on the design of admin site.
+  **Next week:**  will work on creating intuitive and visually appealing user interfaces for the admin side of the application.
 
 * **Ishan**: Will provide assistance developing the front-end table used to display all the missing items.
 
-  **Next week:** Will work on integrating the contact us page.
+  **Next week:** Will work on the design and developement of the Contact Us page to ensure its seamless integration with overall layout and user experience.
 
 * **Jashil**: Worked with Aayushi on the integration of S3 Bucket.
 
-  **Next week:** Establishment of frontend and backend will be done. 
+  **Next week:** Will work on the integration of the frontend with the server-side logic  and databases.
 
 ## Past week team activities: 
 * Working group meeting - 03/26/2024
