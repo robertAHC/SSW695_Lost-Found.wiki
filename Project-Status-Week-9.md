@@ -11,6 +11,12 @@
 | In progress | Connection between front & back end established  |
 | Completed | Login page and backend logic developed ✅ |
 
+-- in progress
+| Status | Symbol | 
+|:--|:--|
+|Report missing item | completed|
+|login | completed|
+|update missing item | completed
 
 **Major Project Feature % completed to date**
 - Missing item report created.
@@ -41,9 +47,9 @@ Now that the team has discussed and agreed upon which user stories to work on fo
     
   **Next week:** Continue working on the testing of the login logic. Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. Start working on the logic needed for admins to insert new user to the database.
 
-* **Aayushi**: Continued working on the development of adding an image to the missing item report. 
+* **Aayushi**: Started developing the search for the missing item. Continued working on the development of adding an image to the missing item report. 
 
-  **Next week:** Work on the development of the user stories that deal with updating the status of a missing item. 
+  **Next week:** Develop the user stories about updating the status of a missing item/Search for missing items. 
 
 * **Meet**: Developed the login form and shared it with the team on Git Hub.
 
@@ -51,7 +57,7 @@ Now that the team has discussed and agreed upon which user stories to work on fo
 
 * **Ishan**: Will provide assistance developing the front-end table used to display all the missing items.
 
-  **Next week:** Will continue to work on this task next week as well.
+  **Next week:** Will work on integrating the contact us page.
 
 * **Jashil**: Worked with Aayushi on the integration of S3 Bucket.
 
