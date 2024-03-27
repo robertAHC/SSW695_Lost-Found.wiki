@@ -5,18 +5,15 @@
 
 | Status | Symbol | 
 |:--|:--|
-| Completed | User Story #1 (Create a missing item report) ✅ |
-| Completed | User Story #2 (Add details about the missing item report) ✅ |
-| Completed | Preliminary database Created and landing page ✅ |
-| In progress | Connection between front & back end established  |
-| Completed | Login page and backend logic developed ✅ |
+| Secure Login | Completed  ✅ |
+| Safeguard Personal Information | In progress (30%) |
+| Report Missing Item | Completed  ✅|
+| Key Details for Easier Search | Not Started  |
+| Search for Missing Item | In progress (50%) |
+| Check and Update Status of a Missing Item  | In progress (30%) |
+| Notification System | Not Started |
+| Visual Representation of All Missing Items | In progress (50%) |
 
--- in progress
-| Status | Symbol | 
-|:--|:--|
-|Report missing item | completed ✅|
-|login | completed ✅|
-|update missing item | completed ✅|
 
 **Major Project Feature % completed to date**
 - Missing item report created.
@@ -61,7 +58,7 @@ Now that the team has discussed and agreed upon which user stories to work on fo
 
 * **Jashil**: Worked with Aayushi on the integration of S3 Bucket.
 
-  **Next week:** Continue to help Aayushi set up and deploying the application. 
+  **Next week:** Establishment of frontend and backend will be done. 
 
 ## Past week team activities: 
 * Working group meeting - 03/26/2024
