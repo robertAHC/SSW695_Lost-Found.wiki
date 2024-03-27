@@ -14,9 +14,9 @@
 -- in progress
 | Status | Symbol | 
 |:--|:--|
-|Report missing item | completed|
-|login | completed|
-|update missing item | completed
+|Report missing item | completed ✅|
+|login | completed ✅|
+|update missing item | completed ✅|
 
 **Major Project Feature % completed to date**
 - Missing item report created.
