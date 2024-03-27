@@ -53,7 +53,7 @@ Now that the team has discussed and agreed upon which user stories to work on fo
 
 * **Meet**: Developed the login form and shared it with the team on Git Hub.
 
-  **Next week:**  Will work with the team to create the table that displays all the missing items.
+  **Next week:**  Will work on the design of admin site.
 
 * **Ishan**: Will provide assistance developing the front-end table used to display all the missing items.
 
@@ -61,7 +61,7 @@ Now that the team has discussed and agreed upon which user stories to work on fo
 
 * **Jashil**: Worked with Aayushi on the integration of S3 Bucket.
 
-  **Next week:** Continue to help Aayushi set up and integrate S3 Bucket. 
+  **Next week:** Continue to help Aayushi set up and deploying the application. 
 
 ## Past week team activities: 
 * Working group meeting - 03/26/2024
