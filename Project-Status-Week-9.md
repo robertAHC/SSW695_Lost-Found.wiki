@@ -9,6 +9,7 @@
 | Completed | User Story #2 (Add details about the missing item report) ✅ |
 | Completed | Preliminary database Created and landing page ✅ |
 | In progress | Connection between front & back end established  |
+| Completed | Login page and backend logic developed ✅ |
 
 
 **Major Project Feature % completed to date**
@@ -16,14 +17,14 @@
 - Adding details to the missing item report has been created.
 - The connection between the front end and back end is in progress.
 - Database Created and landing page.
+- Login page and backend logic developed.
 
 ## Current Project Status Summary:   ✅
-* Sprint Break Dates:  2024-03-11 - 2024-03-15
-* The team met and discussed the user's stories for Sprint 2. The team was able to select the user's stories for this sprint. These include working on the following features:
+* The team is currently in the process of completing the following feature:
 1. User story #5 (Update item found). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
 2. User story #6 (Search for missing items). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
-3. User story #12 (Log in). This feature aims to allow the user to log into their account and use the latest feature (create missing reports, adding details to reports).
-4. User story #13 (Develop signup back-end logic). The end goal is to have a fully working logic that checks for the user in the database and allows the user to log in to the application.
+3. User story #12 (Log in). This feature aims to allow users to log into their accounts and use the tool's different capabilities based on user type (e.g., create missing reports, add details to reports, revoke access to the system).
+4. User story #13 (Develop signup back-end logic). The end goal is to have a fully working logic that allows the admin to insert a new user into the database.
 5. User story #9 (Encrypt Password)—Tentative. If the team has enough time, the goal for this sprint is to add an encryption algorithm to secure the password inserted on the login page.
 
 ## Team Status Summary: 
@@ -36,10 +37,9 @@ Now that the team has discussed and agreed upon which user stories to work on fo
 - Investigate and start implementing some basic security rules. For instance, how can we encrypt a user's password?
 
 ## Individual Team Member Status:
-
-* **Robert**: Started working on the needed code to log into the web application. The goal is to be able to communicate with the database and check for user's credentials to let them into the web application.
+* **Robert**: Completed the login user stories. Currently testing it. 
     
-  **Next week:** Continue working on the development of the login logic. Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. 
+  **Next week:** Continue working on the testing of the login logic. Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. Start working on the logic needed for admins to insert new user to the database.
 
 * **Aayushi**: Continued working on the development of adding an image to the missing item report. 
 
@@ -58,6 +58,7 @@ Now that the team has discussed and agreed upon which user stories to work on fo
   **Next week:** Continue to help Aayushi set up and integrate S3 Bucket. 
 
 ## Past week team activities: 
+* Working group meeting - 03/26/2024
 * Working group meeting - 03/18/2024 & 3/19/2024
 - The team went over the latest status of the project. 
 
@@ -78,6 +79,7 @@ Description of activities in the past week, the date, and who was involved
 * Research on AWS services (Jashil) - 02/26/2024
 
 ## Team Project Decisions: 
+3/26/2024 - NNTR
 3/19/2024 - NNTR
 3/5/2024 - No important decision and/or changes to configurations/architecture was made this week.
 
