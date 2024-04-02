@@ -23,26 +23,24 @@
 - Login page and backend logic developed.
 
 ## Current Project Status Summary:   ✅
-* The team is currently in the process of completing the following feature:
+* The team is currently in the process of completing the following feature this week:
 1. User story #5 (Update item found). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
 2. User story #6 (Search for missing items). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
 3. User story #12 (Log in). This feature aims to allow users to log into their accounts and use the tool's different capabilities based on user type (e.g., create missing reports, add details to reports, revoke access to the system).
 4. User story #13 (Develop signup back-end logic). The end goal is to have a fully working logic that allows the admin to insert a new user into the database.
-5. User story #9 (Encrypt Password)—Tentative. If the team has enough time, the goal for this sprint is to add an encryption algorithm to secure the password inserted on the login page.
 
 ## Team Status Summary: 
-Now that the team has discussed and agreed upon which user stories to work on for sprint 2, the team plans to continue working on those assigned tasks between this week and the next one.
+The team is planning on closing the user stories for sprint 2 this week and start discussing what can we work on for sprint 3.
 
 ## Team Goals for the upcoming week: 
-- Present a small demo of the current features (in progress/done) that the team was able to come up this far.
-- Continue working on the currently assigned user stories.
+- Have all the user stories for sprint 2 completed and closed.
+- Start/continue working on the user stories assigned for sprint 3.
 - Investigate how we can host our basic application so everyone can access it.
-- Investigate and start implementing some basic security rules. For instance, how can we encrypt a user's password?
 
 ## Individual Team Member Status:
-* **Robert**: Completed the login user stories. Currently testing it. 
+* **Robert**: Completed the login user stories. 
     
-  **Next week:** Continue working on the testing of the login logic. Planning to investigate the needed security algorithms/architecture to start brainstorming how our data can be protected and secured. Start working on the logic needed for admins to insert new user to the database.
+  **Next week:** Login logic manually tested. Code Committed to github. Working on the logic needed for admins to insert new users into the database.
 
 * **Aayushi**: Started developing the search for the missing item. Continued working on the development of adding an image to the missing item report. 
 
