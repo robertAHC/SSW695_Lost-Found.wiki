@@ -1,5 +1,5 @@
 # Project: Lost and Found -  Status Update
-## Mid of Sprint 2
+## Mid of Sprint 3
 ## Date:  2024-03-27 - 2024-04-02
 ## Major Project Feature Summary:
 
