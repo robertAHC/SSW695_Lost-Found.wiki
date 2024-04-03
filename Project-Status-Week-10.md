@@ -14,7 +14,6 @@
 | Notification System | Not Started |
 | Visual Representation of All Missing Items | In progress (50%) |
 
-
 **Major Project Feature % completed to date**
 - Missing item report created.
 - Adding details to the missing item report has been created.
@@ -26,7 +25,6 @@
 * The team is currently in the process of completing the following feature this week:
 1. User story #5 (Update item found). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
 2. User story #6 (Search for missing items). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
-3. User story #12 (Log in). This feature aims to allow users to log into their accounts and use the tool's different capabilities based on user type (e.g., create missing reports, add details to reports, revoke access to the system).
 4. User story #13 (Develop signup back-end logic). The end goal is to have a fully working logic that allows the admin to insert a new user into the database.
 
 ## Team Status Summary: 
