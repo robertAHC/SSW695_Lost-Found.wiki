@@ -29,11 +29,11 @@
 4. (Notify student) started the development of the Contact Us feature as well as the notification system.
 
 ## Team Status Summary: 
-The team is planning on closing the user stories for sprint 2 this week and start discussing what we can work on for sprint 3.
+The team is planning on closing the user stories for sprint 3 this week and start discussing what we can work on for sprint 4.
 
 ## Team Goals for the upcoming week: 
-- Have all the user stories for sprint 2 completed and closed.
-- Start/continue working on the user stories assigned for sprint 3.
+- Have all the user stories for sprint 3 completed and closed.
+- Start/continue working on the user stories assigned for sprints 3 & 4.
 - Investigate how we can host our basic application so everyone can access it.
 
 ## Individual Team Member Status:
