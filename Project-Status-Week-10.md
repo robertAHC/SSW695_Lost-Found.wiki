@@ -8,7 +8,6 @@
 | Secure Login | Completed  ✅ |
 | Safeguard Personal Information | In progress (30%) |
 | Report Missing Item | Completed  ✅|
-| Key Details for Easier Search | Not Started  |
 | Search for Missing Item | In progress (50%) |
 | Check and Update Status of a Missing Item  | In progress (30%) |
 | Notification System | In progress (20%) |
