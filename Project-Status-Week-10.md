@@ -26,7 +26,7 @@
 1. (Update report). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
 2. (Search for missing items). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
 3. (Develop signup back-end logic). The end goal is to have a fully working logic that allows the admin to insert a new user into the database.
-4. (Contact us) started the development of the Contact Us feature as well as the notification system.
+4. (Notify student) started the development of the Contact Us feature as well as the notification system.
 
 ## Team Status Summary: 
 The team is planning on closing the user stories for sprint 2 this week and start discussing what we can work on for sprint 3.
@@ -37,25 +37,25 @@ The team is planning on closing the user stories for sprint 2 this week and star
 - Investigate how we can host our basic application so everyone can access it.
 
 ## Individual Team Member Status:
-* **Robert**: Completed the login user stories. 
+* **Robert**: Completed the login user stories. Login logic manually tested. Code Committed to Git Hub.
     
-  **Next week:** Login logic manually tested. Code Committed to Git Hub. Working on the following: Contact us, notification system logic, logic needed for admins to insert new users into the database.
+  **Next week:**  Working on the following: Contact us page, notification system, logic needed for inserting new users into the database.
 
 * **Aayushi**: Started developing the search for the missing item.  
 
-  **Next week:** Finalize the search for the missing item feature and start working on the update report feature.
+  **Next week:** Finalize the search for the missing item feature and start working on the update missing report feature.
 
 * **Meet**: Started working on the admin pages.
 
   **Next week:**  will continue to work on creating intuitive and visually appealing user interfaces for the admin side of the application.
 
-* **Ishan**: Assist Aayushi with the update the missing item report interface.
+* **Ishan**: Assist Aayushi with the updates needed for updating missing item report interface.
 
-  **Next week:** I will assist Robert on the integration of the Contact Us page.
+  **Next week:** Assist Robert with the integration of the Contact Us page.
 
 * **Jashil**: Was assigned to research how to deploy our application using AWS.
 
-  **Next week:** Show a demo to the team internally.
+  **Next week:** Show a demo to the team internally. The goal is to see if we are able to deploy a small application "hello world".
 
 ## Past week team activities: 
 * Working group meeting - 04/02/2024
