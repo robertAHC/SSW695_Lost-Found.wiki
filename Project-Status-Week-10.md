@@ -5,11 +5,11 @@
 
 | Status | Symbol | 
 |:--|:--|
-| Secure Login | Completed  ✅ |
-| Safeguard Personal Information | In progress (30%) |
+| Secure Login | Completed  ✅|
+| Safeguard Personal Information| Complete ✅|
 | Report Missing Item | Completed  ✅|
 | Search for Missing Item | In progress (50%) |
-| Check and Update Status of a Missing Item  | In progress (30%) |
+| Check and Update Status of a Missing Item | In progress (30%) |
 | Notification System | In progress (20%) |
 | Visual Representation of All Missing Items | Completed ✅|
 
