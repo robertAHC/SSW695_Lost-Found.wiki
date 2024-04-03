@@ -11,8 +11,8 @@
 | Key Details for Easier Search | Not Started  |
 | Search for Missing Item | In progress (50%) |
 | Check and Update Status of a Missing Item  | In progress (30%) |
-| Notification System | Not Started |
-| Visual Representation of All Missing Items | In progress (50%) |
+| Notification System | In progress (20%) |
+| Visual Representation of All Missing Items | Completed ✅|
 
 **Major Project Feature % completed to date**
 - Missing item report created.
@@ -23,12 +23,13 @@
 
 ## Current Project Status Summary:   ✅
 * The team is currently in the process of completing the following feature this week:
-1. User story #5 (Update item found). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
-2. User story #6 (Search for missing items). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
-4. User story #13 (Develop signup back-end logic). The end goal is to have a fully working logic that allows the admin to insert a new user into the database.
+1. (Update report). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
+2. (Search for missing items). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
+3. (Develop signup back-end logic). The end goal is to have a fully working logic that allows the admin to insert a new user into the database.
+4. (Contact us) started the development of the Contact Us feature as well as the notification system.
 
 ## Team Status Summary: 
-The team is planning on closing the user stories for sprint 2 this week and start discussing what can we work on for sprint 3.
+The team is planning on closing the user stories for sprint 2 this week and start discussing what we can work on for sprint 3.
 
 ## Team Goals for the upcoming week: 
 - Have all the user stories for sprint 2 completed and closed.
@@ -38,25 +39,26 @@ The team is planning on closing the user stories for sprint 2 this week and star
 ## Individual Team Member Status:
 * **Robert**: Completed the login user stories. 
     
-  **Next week:** Login logic manually tested. Code Committed to github. Working on the logic needed for admins to insert new users into the database.
+  **Next week:** Login logic manually tested. Code Committed to Git Hub. Working on the following: Contact us, notification system logic, logic needed for admins to insert new users into the database.
 
-* **Aayushi**: Started developing the search for the missing item. Continued working on the development of adding an image to the missing item report. 
+* **Aayushi**: Started developing the search for the missing item.  
 
-  **Next week:** Will collaborate with stakeholders to gather requirements and create user stories detailing the functionality needed for updating the status of a missing item and the search process for missing items.
+  **Next week:** Finalize the search for the missing item feature and start working on the update report feature.
 
-* **Meet**: Developed the login form and shared it with the team on Git Hub.
+* **Meet**: Started working on the admin pages.
 
-  **Next week:**  will work on creating intuitive and visually appealing user interfaces for the admin side of the application.
+  **Next week:**  will continue to work on creating intuitive and visually appealing user interfaces for the admin side of the application.
 
-* **Ishan**: Will provide assistance developing the front-end table used to display all the missing items.
+* **Ishan**: Assist Aayushi with the update the missing item report interface.
 
-  **Next week:** Will work on the design and developement of the Contact Us page to ensure its seamless integration with overall layout and user experience.
+  **Next week:** I will assist Robert on the integration of the Contact Us page.
 
-* **Jashil**: Worked with Aayushi on the integration of S3 Bucket.
+* **Jashil**: Was assigned to research how to deploy our application using AWS.
 
-  **Next week:** Will work on the integration of the frontend with the server-side logic  and databases.
+  **Next week:** Show a demo to the team internally.
 
 ## Past week team activities: 
+* Working group meeting - 04/02/2024
 * Working group meeting - 03/26/2024
 * Working group meeting - 03/18/2024 & 3/19/2024
 - The team went over the latest status of the project. 
