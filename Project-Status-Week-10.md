@@ -19,6 +19,7 @@
 - The connection between the front end and back end is in progress.
 - Database Created and landing page.
 - Login page and backend logic developed.
+- Password encryption completed.
 
 ## Current Project Status Summary:   ✅
 * The team is currently in the process of completing the following feature this week:
