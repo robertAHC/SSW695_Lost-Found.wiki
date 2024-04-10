@@ -12,8 +12,8 @@
 | Add details to the missing item report | Completed  ✅|
 | Create login page | Completed  ✅|
 | Secure Login | Completed  ✅|
-| Safeguard Personal Information| Complete ✅|
-| Notification System | Completed ✅ |
+| Safeguard Personal Information| Completed ✅|
+| Send summary report to user | Completed ✅ |
 | Visual Representation of All Missing Items | Completed ✅|
 | Update item detail | In progress (50%) |
 | Search for Missing Item | In progress (50%) |
@@ -31,24 +31,24 @@
 - Password encryption completed.
 
 ## Current Project Status Summary:   ✅
-* The team is currently in the process of completing the following feature this week:
-1. (Update report). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
-2. (Search for missing items). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
-3. (Develop signup back-end logic). The end goal is to have a fully working logic that allows the admin to insert a new user into the database.
-4. (Notify student) started the development of the Contact Us feature as well as the notification system.
+* The team was able to complete the following feature this week:
+1. (***Update report***). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
+2. (***Search for missing items***). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
+4. (Notify students) With this feature, users can now receive a detailed summary of their email regarding what was reported as missing. In addition, the user is now able to send a quick email to our "Lost & Found" department where we can answer questions (Contact us)
 
 ## Team Status Summary: 
-The team is planning on closing the user stories for sprint 3 this week and start discussing what we can work on for sprint 4.
+The team is now in the final process of closing the user stories for sprint 3 this week. Additionally, the team discussed who could successfully help/work the user stories for sprint 4.
 
 ## Team Goals for the upcoming week: 
 - Have all the user stories for sprint 3 completed and closed.
-- Start/continue working on the user stories assigned for sprints 3 & 4.
-- Investigate how we can host our basic application so everyone can access it.
+- Work on the user stories assigned for sprints 4.
+- **** Test the user stories
+- **** Start deploying the application.
 
 ## Individual Team Member Status:
-* **Robert**: Completed the login user stories. Login logic manually tested. Code Committed to Git Hub.
+* **Robert**: Completed the notification system. Users can now receive a notification via email regarding their missing report. In addition to quickly communicate to our "Lost & Found" team with questions using our "Contact us" page.
     
-  **Next week:**  Working on the following: Contact us page, notification system, logic needed for inserting new users into the database.
+  **Next week:** Assist the team in deploying the application.
 
 * **Aayushi**: Started developing the search for the missing item.  
 
@@ -58,7 +58,7 @@ The team is planning on closing the user stories for sprint 3 this week and star
 
   **Next week:**  will continue to work on creating intuitive and visually appealing user interfaces for the admin side of the application.
 
-* **Ishan**: Assist Aayushi with the updates needed for updating missing item report interface.
+* **Ishan**: Assist Aayushi with the updates needed for updating the missing item report interface.
 
   **Next week:** Assist Robert with the integration of the Contact Us page.
 
