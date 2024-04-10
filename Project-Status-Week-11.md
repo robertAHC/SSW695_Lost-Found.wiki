@@ -20,7 +20,7 @@
 | Check and Update Status of a Missing Item | In progress (80%) |
 | Contact us | In progress (98%) |
 | Create the needed test cases | Not started |
-| Deploy the web application | Not started |
+| Deploy the web application | In progress (10%) |
 
 **Major Project Feature % completed to date**
 - Missing item report created.
