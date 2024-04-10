@@ -48,7 +48,7 @@ The team is now in the final process of closing the user stories for sprint 3 th
 ## Individual Team Member Status:
 * **Robert**: Completed the notification system. Users can now receive a notification via email regarding their missing report. In addition to quickly communicate to our "Lost & Found" team with questions using our "Contact us" page.
     
-  **Next week:** Assist the team in deploying the application.
+  **Next week:** Assist the team in deploying the application. As well as creating some test cases using Django.
 
 * **Aayushi**: Started developing the search for the missing item.  
 
