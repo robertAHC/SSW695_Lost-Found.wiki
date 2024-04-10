@@ -62,9 +62,9 @@ The team is now in the final process of closing the user stories for sprint 3 th
 
   **Next week:** Assist Robert with the integration of the Contact Us page.
 
-* **Jashil**: Was assigned to research how to deploy our application using AWS.
+* **Jashil**: Well researched about how can we deploy our Django application on EC2.EC2 instance has been created using Ubuntu OS (can be changed later if required). 
 
-  **Next week:** Show a demo to the team internally. The goal is to see if we are able to deploy a small application "hello world".
+  **Next week:** A small demo of a basic Django app will be deployed and showed to the team internally. Similarly will also try to clone our entire Git repository without missing all the files for our final deployment. 
 
 ## Past week team activities: 
 * Working group meeting - 04/09/2024
