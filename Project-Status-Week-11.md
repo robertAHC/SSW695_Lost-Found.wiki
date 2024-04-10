@@ -5,13 +5,22 @@
 
 | Status | Symbol | 
 |:--|:--|
+| Connect web application to AWS | Completed  ✅|
+| Develop and design the database | Completed ✅|
+| Design the main user interface | Completed  ✅|
+| Create a report for a missing Item | Completed  ✅|
+| Add details to the missing item report | Completed  ✅|
+| Create login page | Completed  ✅|
 | Secure Login | Completed  ✅|
 | Safeguard Personal Information| Complete ✅|
-| Report Missing Item | Completed  ✅|
+| Update item detail | In progress (50%) |
 | Search for Missing Item | In progress (50%) |
 | Check and Update Status of a Missing Item | In progress (30%) |
-| Notification System | In progress (20%) |
+| Notification System | Completed ✅ |
 | Visual Representation of All Missing Items | Completed ✅|
+| Contact us | In progress (95%) |
+| Create the needed test cases | Not started |
+| Deploy the web application | Not started |
 
 **Major Project Feature % completed to date**
 - Missing item report created.
