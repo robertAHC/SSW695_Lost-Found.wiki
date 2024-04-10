@@ -15,10 +15,10 @@
 | Safeguard Personal Information| Completed ✅|
 | Send summary report to user | Completed ✅ |
 | Visual Representation of All Missing Items | Completed ✅|
-| Update item detail | In progress (50%) |
-| Search for Missing Item | In progress (50%) |
-| Check and Update Status of a Missing Item | In progress (30%) |
-| Contact us | In progress (95%) |
+| Update item detail | In progress (80%) |
+| Search for Missing Item | In progress (80%) |
+| Check and Update Status of a Missing Item | In progress (80%) |
+| Contact us | In progress (98%) |
 | Create the needed test cases | Not started |
 | Deploy the web application | Not started |
 
@@ -67,6 +67,7 @@ The team is now in the final process of closing the user stories for sprint 3 th
   **Next week:** Show a demo to the team internally. The goal is to see if we are able to deploy a small application "hello world".
 
 ## Past week team activities: 
+* Working group meeting - 04/09/2024
 * Working group meeting - 04/02/2024
 * Working group meeting - 03/26/2024
 * Working group meeting - 03/18/2024 & 3/19/2024
