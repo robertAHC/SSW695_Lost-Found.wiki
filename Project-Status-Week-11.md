@@ -32,9 +32,11 @@
 
 ## Current Project Status Summary:   ✅
 * The team was able to complete the following feature this week:
-1. (***Update report***). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
-2. (***Search for missing items***). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
-4. (Notify students) With this feature, users can now receive a detailed summary of their email regarding what was reported as missing. In addition, the user is now able to send a quick email to our "Lost & Found" department where we can answer questions (Contact us)
+1. (Notify students) With this feature, users can now receive a detailed summary of their email regarding what was reported as missing. In addition, the user is now able to send a quick email to our "Lost & Found" department where we can answer questions (Contact us)
+* By the end of this week the following will be completed:
+2. (***Update report***). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
+3. (***Search for missing items***). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
+
 
 ## Team Status Summary: 
 The team is now in the final process of closing the user stories for sprint 3 this week. Additionally, the team discussed who could successfully help/work the user stories for sprint 4.
