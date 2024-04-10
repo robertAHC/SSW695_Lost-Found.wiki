@@ -42,8 +42,8 @@ The team is now in the final process of closing the user stories for sprint 3 th
 ## Team Goals for the upcoming week: 
 - Have all the user stories for sprint 3 completed and closed.
 - Work on the user stories assigned for sprints 4.
-- **** Test the user stories
-- **** Start deploying the application.
+- Create Test cases. 
+- Start deploying the application.
 
 ## Individual Team Member Status:
 * **Robert**: Completed the notification system. Users can now receive a notification via email regarding their missing report. In addition to quickly communicate to our "Lost & Found" team with questions using our "Contact us" page.
