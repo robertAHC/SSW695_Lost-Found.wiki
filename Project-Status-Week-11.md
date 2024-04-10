@@ -13,11 +13,11 @@
 | Create login page | Completed  ✅|
 | Secure Login | Completed  ✅|
 | Safeguard Personal Information| Complete ✅|
+| Notification System | Completed ✅ |
+| Visual Representation of All Missing Items | Completed ✅|
 | Update item detail | In progress (50%) |
 | Search for Missing Item | In progress (50%) |
 | Check and Update Status of a Missing Item | In progress (30%) |
-| Notification System | Completed ✅ |
-| Visual Representation of All Missing Items | Completed ✅|
 | Contact us | In progress (95%) |
 | Create the needed test cases | Not started |
 | Deploy the web application | Not started |
