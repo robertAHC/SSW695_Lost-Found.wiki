@@ -50,19 +50,19 @@ The team is now in the final process of closing the user stories for sprint 3 th
     
   **Next week:** Assist the team in deploying the application. As well as creating some test cases using Django.
 
-* **Aayushi**: Started developing the search for the missing item.  
+* **Aayushi**: Worked on search for missing item and update missing item.  
 
-  **Next week:** Finalize the search for the missing item feature and start working on the update missing report feature.
+  **Next week:** Will work on report missing item and update missing item test cases.
 
-* **Meet**: Started working on the admin pages.
+* **Meet**: Worked on the frontend UI changes of user side.
 
-  **Next week:**  will continue to work on creating intuitive and visually appealing user interfaces for the admin side of the application.
+  **Next week:**  Will work on the test cases of update items.
 
-* **Ishan**: Assist Aayushi with the updates needed for updating the missing item report interface.
+* **Ishan**: Working on update missing item UI.
 
-  **Next week:** Assist Robert with the integration of the Contact Us page.
+  **Next week:** Will work on frontend changes of list missing item.
 
-* **Jashil**: Well researched about how can we deploy our Django application on EC2.EC2 instance has been created using Ubuntu OS (can be changed later if required). 
+* **Jashil**: Well researched about how can we deploy our Django application on EC2. EC2 instance has been created using Ubuntu OS (can be changed later if required). 
 
   **Next week:** A small demo of a basic Django app will be deployed and showed to the team internally. Similarly will also try to clone our entire Git repository without missing all the files for our final deployment. 
 
