@@ -16,9 +16,9 @@
 | Send summary report to user | Completed ✅ |
 | Visual Representation of All Missing Items | Completed ✅|
 | Update item detail | Completed ✅ |
-| Search for Missing Item | In progress (92%) |
+| Search for Missing Item | In progress (95%) |
 | Contact us | Completed ✅ |
-| Create the needed test cases/manual | In progress (15%) |
+| Create the needed test cases/manual | In progress (25%) |
 | Deploy the web application | In progress (75%) |
 
 **Major Project Feature % completed to date**
@@ -28,32 +28,32 @@
 - Database Created and landing page.
 - Login page and backend logic developed.
 - Password encryption completed.
+- Contact us backend logic is completed
 
 ## Current Project Status Summary:   ✅
 * The team was able to complete the following feature this week:
-1. (Notify students) With this feature, users can now receive a detailed summary of their email regarding what was reported as missing. In addition, the user is now able to send a quick email to our "Lost & Found" department where we can answer questions (Contact us)
-* By the end of this week the following will be completed:
-2. (***Update report***). This feature aims to provide the opportunity to whoever created the missing report to update from "missing" to found" or potentially update any detail of the selected report. 
-3. (***Search for missing items***). This feature aims to display a table of all the missing items, and by adding some search criteria, the user can narrow it down to specific requirements.
-
+1. The Contact Us page is fully completed and tested. Students can now send quick email requests to the "Lost and Found" team.
+2. The ability to update a request is now fully completed.
+3. Jashil was able to test the deployment of a basic application. Unfortunately, his account got locked, and it will be unlocked on 4/17/24.
+4. The team is creating test cases and reports for the application's features.
+5. The team implemented additional security features to prevent unauthorized access.
 
 ## Team Status Summary: 
-The team is now in the final process of closing the user stories for sprint 3 this week. Additionally, the team discussed who could successfully help/work the user stories for sprint 4.
+The team is now in the final process of closing the user stories for sprint 4 this week.
 
 ## Team Goals for the upcoming week: 
-- Have all the user stories for sprint 3 completed and closed.
-- Work on the user stories assigned for sprints 4.
-- Create Test cases. 
-- Start deploying the application.
+- Provide the final presentation
+- Complete all the test cases/report 
+- Deploy the application.
 
 ## Individual Team Member Status:
-* **Robert**: Completed the notification system. Users can now receive a notification via email regarding their missing report. In addition to quickly communicate to our "Lost & Found" team with questions using our "Contact us" page.
+* **Robert**: Completed the Contact Us page. Added security features to prevent access to unauthorized users. Started creating the final presentation.
     
-  **Next week:** Assist the team in deploying the application. As well as creating some test cases using Django.
+  **Next week:** Assist Jashil if needed with the application deployment. Continue working on the final presentation.
 
 * **Aayushi**: Completed the Update item detail.
 
-  **Next week:** Will finish testing the (user feature/test cases)
+  **Next week:** Will finish testing the Search for Missing Item and will assist Jashil if needed with the application deployment.
 
 * **Meet**: Started working on the manual test/report
 
@@ -65,9 +65,10 @@ The team is now in the final process of closing the user stories for sprint 3 th
 
 * **Jashil**: Was able to deploy a testing application.
 
-  **Next week:** Currently working on the deployment of our application. AWS locked his account. Current progress 75 completed.
+  **Next week:** Currently working on the deployment of our application. 
 
 ## Past week team activities: 
+* Working group meeting - 04/16/2024
 * Working group meeting - 04/09/2024
 * Working group meeting - 04/02/2024
 * Working group meeting - 03/26/2024
