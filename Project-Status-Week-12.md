@@ -1,6 +1,6 @@
 # Project: Lost and Found -  Status Update
-## End of Sprint 3
-## Date:  2024-04-02 - 2024-04-10
+## End of Sprint 4
+## Date:  2024-04-10 - 2024-04-16
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -19,7 +19,7 @@
 | Search for Missing Item | In progress (80%) |
 | Check and Update Status of a Missing Item | In progress (80%) |
 | Contact us | Completed ✅ |
-| Create the needed test cases | Not started |
+| Create the needed test cases | In progress (15%) |
 | Deploy the web application | In progress (75%) |
 
 **Major Project Feature % completed to date**
