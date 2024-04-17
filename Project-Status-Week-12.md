@@ -15,11 +15,10 @@
 | Safeguard Personal Information| Completed ✅|
 | Send summary report to user | Completed ✅ |
 | Visual Representation of All Missing Items | Completed ✅|
-| Update item detail | In progress (80%) |
-| Search for Missing Item | In progress (80%) |
-| Check and Update Status of a Missing Item | In progress (80%) |
+| Update item detail | Completed ✅ |
+| Search for Missing Item | In progress (92%) |
 | Contact us | Completed ✅ |
-| Create the needed test cases | In progress (15%) |
+| Create the needed test cases/manual | In progress (15%) |
 | Deploy the web application | In progress (75%) |
 
 **Major Project Feature % completed to date**
@@ -52,21 +51,21 @@ The team is now in the final process of closing the user stories for sprint 3 th
     
   **Next week:** Assist the team in deploying the application. As well as creating some test cases using Django.
 
-* **Aayushi**: Worked on search for missing item and update missing item.  
+* **Aayushi**: Completed the Update item detail.
 
-  **Next week:** Will work on report missing item and update missing item test cases.
+  **Next week:** Will finish testing the (user feature/test cases)
 
-* **Meet**: Worked on the frontend UI changes of user side.
+* **Meet**: Started working on the manual test/report
 
-  **Next week:**  Will work on the test cases of update items.
+  **Next week:**  Will continue to work on manual test/report.
 
-* **Ishan**: Working on update missing item UI.
+* **Ishan**: Started working on the manual test/report
 
-  **Next week:** Will work on frontend changes of list missing item.
+  **Next week:** Will continue to work on manual test/report.
 
-* **Jashil**: Well researched about how can we deploy our Django application on EC2. EC2 instance has been created using Ubuntu OS (can be changed later if required). 
+* **Jashil**: Was able to deploy a testing application.
 
-  **Next week:** A small demo of a basic Django app will be deployed and showed to the team internally. Similarly will also try to clone our entire Git repository without missing all the files for our final deployment. 
+  **Next week:** Currently working on the deployment of our application. AWS locked his account. Current progress 75 completed.
 
 ## Past week team activities: 
 * Working group meeting - 04/09/2024
