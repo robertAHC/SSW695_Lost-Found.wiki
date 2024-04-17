@@ -18,9 +18,9 @@
 | Update item detail | In progress (80%) |
 | Search for Missing Item | In progress (80%) |
 | Check and Update Status of a Missing Item | In progress (80%) |
-| Contact us | In progress (98%) |
+| Contact us | Completed ✅ |
 | Create the needed test cases | Not started |
-| Deploy the web application | In progress (10%) |
+| Deploy the web application | In progress (75%) |
 
 **Major Project Feature % completed to date**
 - Missing item report created.
