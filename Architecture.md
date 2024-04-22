@@ -43,7 +43,7 @@ Languages:
 
 Frameworks: 
 
-* Boostrap, Django 
+* Bootstrap, Django 
 
 Infrastructure (hosting platform): 
 
