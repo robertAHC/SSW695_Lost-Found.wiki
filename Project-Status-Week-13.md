@@ -92,6 +92,7 @@ Description of activities in the past week, the date, and who was involved
 * Research on AWS services (Jashil) - 02/26/2024
 
 ## Team Project Decisions: 
+4/22/2024 - The team decided to use Vercel for hosting and deploying our web application
 3/26/2024 - NNTR
 3/19/2024 - NNTR
 3/5/2024 - No important decision and/or changes to configurations/architecture was made this week.
