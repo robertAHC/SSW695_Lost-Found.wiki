@@ -16,10 +16,10 @@
 | Send summary report to user | Completed ✅ |
 | Visual Representation of All Missing Items | Completed ✅|
 | Update item detail | Completed ✅ |
-| Search for Missing Item | In progress (95%) |
+| Search for Missing Item | Completed ✅ |
 | Contact us | Completed ✅ |
-| Create the needed test cases/manual | In progress (%) |
-| Deploy the web application | In progress (%) |
+| Create the needed test cases/manual report | Completed ✅ |
+| Deploy the web application | Completed ✅ |
 
 **Major Project Feature % completed to date**
 - Missing item report created.
