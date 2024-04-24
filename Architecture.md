@@ -47,7 +47,7 @@ Frameworks:
 
 Infrastructure (hosting platform): 
 
-* AWS 
+* Vercel
 
 # Solution Design
 ### High-Level Context View Diagram
